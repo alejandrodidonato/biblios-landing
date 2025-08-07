@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Biblios</title>
+        <meta name="description" content="" />
+        <link
+            rel="shortcut icon"
+            href="./assets/favicon-16x16.png"
+            type="image/x-icon"
+        />
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:title" content="Title of the project" />
+        <meta property="og:description" content="" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://github.com/PaulleDemon" />
+        <!--Replace with the current website url-->
+        <meta property="og:image" content="" />
+
+        <!-- <link rel="stylesheet" href="../../tailwind-css/tailwind-runtime.css"> -->
+        <link rel="stylesheet" href="./css/tailwind-build.css" />
+        <link rel="stylesheet" href="css/index.css" />
+
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/icon?family=Material+Icons"
+        />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,400,0,0&icon_names=search" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
+            integrity="sha512-dPXYcDub/aeb08c63jRq/k6GaKccl256JQy/AnOq7CAnEZ9FzSL9wSbcZkMp4R26vBsMLFYH4kQ67/bbV8XaCQ=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Markazi+Text:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        
+            <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    </head>
+    <body class="tw-flex tw-min-h-[100vh] tw-flex-col tw-bg-[#F4F2E9]">
+        <header
+            class="tw-absolute tw-top-0 tw-z-20 tw-flex tw-w-full tw-bg-opacity-0 
+                    tw-px-[5%] max-lg:tw-mr-auto max-lg:tw-px-4 lg:tw-justify-around"
+        >
+            <a class="tw-h-[80px] tw-w-[100px] tw-p-[4px]" href="">
+                <img
+                    src="./assets/logo.png"
+                    alt="logo"
+                    class="w-full tw-h-full tw-object-contain"
+                />
+            </a>
+            <div
+                class="collapsible-header animated-collapse max-lg:tw-shadow-md"
+                id="collapsed-header-items"
+            >
+                <div
+                    class="tw-flex tw-h-full tw-w-max tw-gap-5 tw-text-base tw-text-black 
+                            max-lg:tw-mt-[30px] max-lg:tw-flex-col max-lg:tw-place-items-end 
+                            max-lg:tw-gap-5 lg:tw-mx-auto lg:tw-place-items-center"
+                >
+                   
+                    <a class="header-links" href="#features"> Funcionalidades </a>
+                    <a class="header-links" href="#we-offer"> ¿Qué ofrece Biblios? </a>
+                    <a class="header-links" href="#newsletter"> Newsletter </a>
+                </div>
+                <div
+                    class="tw-mx-4 tw-flex tw-place-items-center tw-gap-[20px] tw-text-base 
+                            max-md:tw-w-full max-md:tw-flex-col max-md:tw-place-content-center"
+                >
+                    <a
+                        href="https://biblios-app.vercel.app/login"
+                        aria-label="signup"
+                        class="tw-flex tw-h-[40px] tw-place-items-center tw-gap-2 tw-rounded-full
+                                tw-bg-primary tw-text-white px-8"
+                    >
+                        <span>Login</span>
+    
+                    </a>
+                    <a
+                        href="https://biblios-app.vercel.app/register"
+                        aria-label="signup"
+                        class="tw-flex tw-h-[40px] tw-place-items-center tw-gap-2 tw-rounded-full
+                                tw-bg-primary tw-text-white px-8"
+                    >
+                        <span>Registro</span>
+    
+                    </a>
+                </div>
+            </div>
+            <button
+                class="bi bi-list tw-absolute tw-right-3 tw-top-3 tw-z-50 tw-text-3xl 
+                        tw-text-black lg:tw-hidden"
+                onclick="toggleHeader()"
+                aria-label="menu"
+                id="collapse-btn"
+            ></button>
+        </header>
+
+        <section
+            class="tw-relative tw-flex tw-min-h-[100vh] tw-w-full tw-max-w-[100vw] tw-flex-col 
+                    tw-overflow-hidden max-lg:tw-p-4 max-md:tw-mt-[50px]"
+        >
+            <div
+                class="tw-flex tw-h-full tw-min-h-[100vh] tw-w-full tw-place-content-center 
+                        tw-gap-6 tw-p-[5%] max-xl:tw-place-items-center max-lg:tw-flex-col"
+            >
+                <div class="tw-flex tw-flex-col tw-place-content-center ">
+                    <div
+                        class="tw-flex tw-flex-wrap tw-text-6xl tw-font-semibold tw-uppercase 
+                                tw-leading-[80px] max-lg:tw-text-4xl max-md:tw-leading-snug max-w-[300px]"
+                    >
+                        <span class="reveal-hero-text titulo-hero text-[#425d07] capitalize">
+                            Intercambiá.
+                        </span>
+                        <br />
+                        <span class="reveal-hero-text titulo-hero text-[#8c6643] capitalize"> Vendé. </span>
+                        <br />
+                        <span class="reveal-hero-text titulo-hero text-[#779A4A] capitalize"> Ahorrá. </span>
+                    </div>
+                    <div
+                        class="reveal-hero-text tw-mt-2 tw-max-w-[460px] tw-p-2 
+                                tw-text-left max-lg:tw-max-w-full text-xl"
+                    >
+                        En Biblios le das nueva vida a tus libros: ofrecelos, vendelos o intercambialos con otros lectores sin gastar de más.
+Sumás lecturas, compartís conocimiento y contribuís a una comunidad más sustentable.
+                    </div>
+
+                </div>
+
+                <div
+                    class="tw-flex tw-w-full tw-max-w-[50%] tw-place-content-center tw-place-items-center 
+                            tw-overflow-hidden max-lg:tw-max-w-[unset]"
+                >
+                    <div
+                        class="tw-relative tw-flex tw-max-h-[680px] tw-min-h-[450px] tw-min-w-[350px] 
+                            tw-max-w-[750px] tw-overflow-hidden max-lg:tw-h-fit max-lg:tw-max-h-[320px] 
+                            max-lg:tw-min-h-[180px] max-lg:tw-w-[320px] max-lg:tw-min-w-[320px]"
+                    >
+                        <img
+                            src="./assets/images/home/iphone.png"
+                            alt="app"
+                            class="reveal-hero-img tw-z-[1] tw-h-full tw-w-full tw-object-contain"
+                        />
+
+                        <div
+                            class="tw-absolute tw-bottom-0 tw-left-1/2 tw-h-[80%] tw-w-[80%] 
+                                    tw--translate-x-1/2 tw-rounded-full tw-bg-secondary"
+                            id="hero-img-bg"
+                        ></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+       
+        <section
+            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-overflow-hidden tw-p-6" id="features"
+        >
+            <div
+                class="reveal-up tw-flex tw-min-h-[60vh] tw-place-content-center tw-place-items-center
+                        tw-gap-[10%] max-lg:tw-flex-col max-lg:tw-gap-10"
+            >
+                <div class="tw-flex">
+                    <div class="tw-h-[400px] tw-w-[500px]">
+                        <img
+                            src="./assets/images/home/2.png"
+                            alt="product1"
+                            class="tw-h-full tw-w-full tw-object-contain"
+                        />
+                    </div>
+                     <div class="tw-h-[400px] tw-w-[500px]">
+                        <img
+                            src="./assets/images/home/3.png"
+                            alt="product1"
+                            class="tw-h-full tw-w-full tw-object-contain"
+                        />
+                    </div>
+                </div>
+                <div
+                    class="tw-mt-6 tw-flex tw-max-w-[450px] tw-flex-col tw-gap-4"
+                >
+                    <h3 class="tw-text-3xl tw-font-medium text-[#425d07]">Encontrá lo que querés leer</h3>
+                    <h4 class="tw-text-xl tw-font-medium">Busca entre miles de títulos y descubrí si alguien ya lo tiene para intercambiar.</h4>
+
+                    <div class="tw-mt-4 tw-flex tw-flex-col tw-gap-3">
+                        <h4 class="tw-text-md tw-font-medium">
+                            <i class="bi bi-check-all !tw-text-xl text-[#779A4A]"></i>
+                            Búsqueda inteligente con datos de Google Books.
+                        </h4>
+                    </div>
+                    <div class="tw-mt-2 tw-flex tw-flex-col tw-gap-3">
+                        <h4 class="tw-text-md tw-font-medium">
+                            <i class="bi bi-check-all !tw-text-xl text-[#779A4A]"></i>
+                            Guardá tus búsquedas.
+                        </h4>
+
+                    </div>
+                    <div class="tw-mt-2 tw-flex tw-flex-col tw-gap-3">
+                        <h4 class="tw-text-md tw-font-medium">
+                            <i class="bi bi-check-all !tw-text-xl text-[#779A4A]"></i>
+                            Filtrá por titulo, libro, autor o ISBN.
+                        </h4>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section
+            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-overflow-hidden tw-p-6" 
+        >
+            <div
+                class="reveal-up tw-flex tw-min-h-[60vh] tw-place-content-center tw-place-items-center 
+                        tw-gap-[10%] max-lg:tw-flex-col max-lg:tw-gap-10"
+            >
+                <div
+                    class="tw-mt-6 tw-flex tw-max-w-[450px] tw-flex-col tw-gap-4"
+                >
+                   <h3 class="tw-text-3xl tw-font-medium text-[#425d07]">Poné en circulación tus libros</h3>
+                    <h4 class="tw-text-xl tw-font-medium">Subí tu libro en segundos, asignale valor y empezá a recibir ofertas.</h4>
+
+                    <div class="tw-mt-4 tw-flex tw-flex-col tw-gap-3">
+                        <h4 class="tw-text-md tw-font-medium">
+                            <i class="bi bi-check-all !tw-text-xl text-[#779A4A]"></i>
+                            Dependiendo del título, edición, estado del libro y otros factores tus libros tienen un precio en tokens.
+                        </h4>
+                    </div>
+                    <div class="tw-mt-2 tw-flex tw-flex-col tw-gap-3">
+                        <h4 class="tw-text-md tw-font-medium">
+                            <i class="bi bi-check-all !tw-text-xl text-[#779A4A]"></i>
+                            Recibí 100 tokens de regalo al publicar tu primer libro.
+                        </h4>
+
+                    </div>
+                </div>
+
+                <div class="tw-flex">
+                    <div class="tw-h-[450px] tw-w-[300px]">
+                        <img
+                            src="./assets/images/home/5.png"
+                            alt="product1"
+                            class="tw-h-full tw-w-full tw-object-contain"
+                        />
+                    </div>
+                    <div class="tw-h-[450px] tw-w-[300px]">
+                        <img
+                            src="./assets/images/home/4.png"
+                            alt="product1"
+                            class="tw-h-full tw-w-full tw-object-contain"
+                        />
+                    </div>
+                    
+                </div>
+
+            </div>
+        </section>
+
+        <section
+            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-flex-col tw-place-content-center 
+                    tw-place-items-center tw-overflow-hidden tw-p-6" id="we-offer"
+        >
+            <div
+                class="reveal-up tw-flex tw-min-h-[300px] tw-w-full tw-place-content-center 
+                        tw-place-items-center tw-gap-8 tw-rounded-xl tw-p-4 max-lg:tw-flex-col"
+            >
+                <div
+                    class="tw-flex tw-h-[450px] tw-w-[350px] tw-flex-col tw-gap-[5%] 
+                            tw-rounded-xl bg-[#425d07] tw-p-8"
+                >
+                    <div
+                        class="tw-flex tw-h-[80px] tw-w-[80px] tw-place-content-center tw-items-center 
+                                tw-rounded-full tw-bg-white"
+                    >
+                        <i class="bi bi-search text-3xl"></i>
+                    </div>
+
+                    <h3 class="tw-mt-5 tw-text-3xl tw-font-medium  text-white">
+                        Buscá entre miles de títulos de forma simple.
+                    </h3>
+                    <p class="tw-text-lg  text-white">
+                        En Biblios no tenés que adivinar si alguien tiene el libro que querés: buscalo por título, autor o ISBN y guardá tu búsqueda.
+                    </p>
+                </div>
+
+                <div
+                    class="tw-flex tw-h-[450px] tw-w-[350px] tw-flex-col tw-gap-[5%] tw-rounded-xl
+                         bg-[#8c6643] tw-p-8"
+                >
+                    <div
+                        class="tw-flex tw-h-[80px] tw-w-[80px] tw-place-content-center tw-items-center 
+                                tw-rounded-full tw-bg-white"
+                    >
+                        <i class="bi bi-chat text-3xl"></i>
+                    </div>
+
+                    <h3 class="tw-mt-5 tw-text-3xl tw-font-medium text-white">
+                        Chateá y envía ofertas de intercambio
+                    </h3>
+                    <p class="tw-text-lg text-white">
+                        Coordiná el intercambio con mensajes y ofertas dinámicas: decile qué querés dar, qué querés recibir y negociá al instante.
+                    </p>
+                </div>
+                <div
+                    class="tw-flex tw-h-[450px] tw-w-[350px] tw-flex-col tw-gap-[5%] tw-rounded-xl 
+                            bg-[#779A4A] tw-p-8"
+                >
+                    <div
+                        class="tw-flex tw-h-[80px] tw-w-[80px] tw-place-content-center tw-items-center 
+                                tw-rounded-full tw-bg-white"
+                    >
+                        <i class="bi bi-coin text-3xl"></i>
+                    </div>
+
+                    <h3 class="tw-mt-5 tw-text-3xl tw-font-medium text-white">Libris: tu moneda para equilibrar intercambios</h3>
+                    <p class="tw-text-lg text-white">
+                        Libris es la moneda interna que ajusta diferencias entre libros, permitiendo intercambios justos sin que tengas que pagar de más.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    
+
+     
+
+        <section
+            class="tw-flex tw-w-full tw-flex-col tw-place-content-center tw-place-items-center tw-gap-[10%] 
+                    tw-p-[5%] tw-px-[10%]" id="newsletter"
+        >
+            <div
+                class="tw-flex tw-w-full tw-flex-col tw-place-content-center tw-place-items-center tw-gap-3"
+            >
+                <h2 class="tw-text-xl max-md:tw-text-lg">
+                    Unite a nuestro newsletter
+                </h2>
+
+                <div
+                    class="tw-flex tw-h-[60px] tw-place-items-center tw-gap-2 tw-overflow-hidden tw-p-2"
+                >
+                    <input
+                        type="email"
+                        class="input tw-h-full tw-w-full tw-p-2 tw-outline-none"
+                        placeholder="email"
+                    />
+                    <a
+                        class="btn tw-transition-colors tw-duration-[0.3s]"
+                        href=""
+                    >
+                        Suscribirme
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer
+            class="tw-mt-auto tw-flex tw-w-full tw-place-content-around tw-gap-3 tw-p-[5%] tw-px-[10%] 
+                    tw-text-black max-md:tw-flex-col"
+        >
+            <div
+                class="tw-flex tw-h-full tw-w-[250px] tw-flex-col tw-place-items-center tw-gap-6 
+                        max-md:tw-w-full"
+            >
+                <img
+                    src="./assets/logo.png"
+                    alt="logo"
+                    srcset=""
+                    class="tw-max-w-[120px]"
+                />
+                <div class="tw-mt-3 tw-text-lg tw-font-semibold text-[#779A4A]">Seguinos</div>
+                <div class="tw-flex tw-gap-4 tw-text-2xl text-[#779A4A]">
+                    <a href="https://facebook.com/#" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a
+                        href="https://twitter.com/#"
+                        aria-label="Twitter"
+                    >
+                        <i class="bi bi-twitter"></i>
+                    </a>
+                    <a
+                        href="https://instagram.com/#"
+                        class="tw-h-[40px] tw-w-[40px]"
+                        aria-label="Instagram"
+                    >
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            
+        </footer>
+    </body>
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.0/gsap.min.js"
+        integrity="sha512-B1lby8cGcAUU3GR+Fd809/ZxgHbfwJMp0jLTVfHiArTuUt++VqSlJpaJvhNtRf3NERaxDNmmxkdx2o+aHd4bvw=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    ></script>
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.0/ScrollTrigger.min.js"
+        integrity="sha512-AY2+JxnBETJ0wcXnLPCcZJIJx0eimyhz3OJ55k2Jx4RtYC+XdIi2VtJQ+tP3BaTst4otlGG1TtPJ9fKrAUnRdQ=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    ></script>
+
+    <script src="./index.js"></script>
+
+    <style>
+        .swiper-pagination-bullet {
+            width: 10px;
+            height: 10px;
+            text-align: center;
+            /* font-size: 12px; */
+            opacity: 1;
+            background: #f7f7f7fa;
+            left: auto;
+        }
+        .swiper-pagination-bullet:hover {
+            color: #000;
+            opacity: 1;
+            background: #ede0e0bd;
+        }
+
+        .swiper-pagination-bullet-active {
+            background: #f39696 !important;
+        }
+
+        .swiper {
+            padding: 10px !important;
+        }
+    </style>
+
+    <script>
+        const swiper = new Swiper('.swiper', {
+            // Optional parameters
+            direction: 'horizontal',
+            loop: true,
+            centeredSlides: true,
+
+            // If we need pagination
+            pagination: {
+                el: '.pagination-container',
+                clickable: true,
+                renderBullet: function (index, className) {
+                    return `<span class="${className}"></span>`
+                },
+            },
+            // Navigation arrows
+            navigation: {
+                nextEl: '.testmonial-next',
+                prevEl: '.testmonial-prev',
+            },
+        })
+    </script>
+</html>
